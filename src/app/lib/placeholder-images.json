@@ -1,0 +1,35 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "doctor-1",
+      "description": "Female doctor smiling in office",
+      "imageUrl": "https://picsum.photos/seed/doc1/400/400",
+      "imageHint": "doctor professional"
+    },
+    {
+      "id": "doctor-2",
+      "description": "Male doctor with stethoscope",
+      "imageUrl": "https://picsum.photos/seed/doc2/400/400",
+      "imageHint": "physician medical"
+    },
+    {
+      "id": "doctor-3",
+      "description": "Specialist surgeon",
+      "imageUrl": "https://picsum.photos/seed/doc3/400/400",
+      "imageHint": "surgeon hospital"
+    },
+    {
+      "id": "hospital-1",
+      "description": "Modern hospital building",
+      "imageUrl": "https://picsum.photos/seed/hosp1/800/600",
+      "imageHint": "hospital building"
+    },
+    {
+      "id": "telehealth-hero",
+      "description": "Patient using laptop for consultation",
+      "imageUrl": "https://picsum.photos/seed/tele1/1200/800",
+      "imageHint": "telehealth consultation"
+    }
+  ]
+}
