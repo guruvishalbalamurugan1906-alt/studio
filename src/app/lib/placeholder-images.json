@@ -2,28 +2,52 @@
 {
   "placeholderImages": [
     {
-      "id": "doctor-1",
-      "description": "Dr Arul Selvan KG Hospital",
-      "imageUrl": "https://picsum.photos/seed/doc1/400/400",
-      "imageHint": "doctor neurology"
-    },
-    {
-      "id": "doctor-2",
-      "description": "Dr Nirmala PSG Hospital",
-      "imageUrl": "https://picsum.photos/seed/doc2/400/400",
-      "imageHint": "pediatrician medical"
-    },
-    {
       "id": "psg-hospital",
-      "description": "PSG Hospitals Coimbatore",
-      "imageUrl": "https://picsum.photos/seed/psg/800/600",
+      "description": "PSG Hospitals, Coimbatore - A leading 1800-bed multi-specialty facility.",
+      "imageUrl": "https://picsum.photos/seed/psg_hospital/1200/800",
       "imageHint": "hospital building"
     },
     {
       "id": "kmch-hospital",
-      "description": "KMCH Coimbatore",
-      "imageUrl": "https://picsum.photos/seed/kmch/800/600",
+      "description": "Kovai Medical Center and Hospital (KMCH) - Advanced tertiary care on Avinashi Road.",
+      "imageUrl": "https://picsum.photos/seed/kmch_hospital/1200/800",
       "imageHint": "modern hospital"
+    },
+    {
+      "id": "kg-hospital",
+      "description": "KG Hospital - Renowned for advanced cardiac and post-graduate medical research.",
+      "imageUrl": "https://picsum.photos/seed/kg_hospital/1200/800",
+      "imageHint": "medical center"
+    },
+    {
+      "id": "gknm-hospital",
+      "description": "G. Kuppuswamy Naidu Memorial Hospital - Excellence in Cardiology and Oncology.",
+      "imageUrl": "https://picsum.photos/seed/gknm_hospital/1200/800",
+      "imageHint": "healthcare facility"
+    },
+    {
+      "id": "doctor-arul",
+      "description": "Dr. Arul Selvan, Senior Consultant Neurologist.",
+      "imageUrl": "https://picsum.photos/seed/dr_arul/400/400",
+      "imageHint": "doctor neurology"
+    },
+    {
+      "id": "doctor-nirmala",
+      "description": "Dr. Nirmala Chandrasekar, Chief Pediatrician.",
+      "imageUrl": "https://picsum.photos/seed/dr_nirmala/400/400",
+      "imageHint": "doctor pediatric"
+    },
+    {
+      "id": "doctor-madan",
+      "description": "Dr. Madan Mohan, Lead Cardiologist.",
+      "imageUrl": "https://picsum.photos/seed/dr_madan/400/400",
+      "imageHint": "doctor cardiology"
+    },
+    {
+      "id": "doctor-senthil",
+      "description": "Dr. Senthil Kumar, Orthopedic Surgeon.",
+      "imageUrl": "https://picsum.photos/seed/dr_senthil/400/400",
+      "imageHint": "doctor orthopedic"
     }
   ]
 }

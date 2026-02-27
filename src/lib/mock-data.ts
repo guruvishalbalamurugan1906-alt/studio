@@ -17,6 +17,7 @@ export type Hospital = {
   type: string;
   rating: number;
   imageUrl: string;
+  description: string;
 };
 
 export const doctors: Doctor[] = [
@@ -27,7 +28,7 @@ export const doctors: Doctor[] = [
     location: 'KG Hospital, Coimbatore',
     availability: 'Mon, Wed, Fri',
     rating: 4.9,
-    imageUrl: 'https://picsum.photos/seed/doc1/400/400',
+    imageUrl: 'https://picsum.photos/seed/dr_arul/400/400',
     experience: '22 years'
   },
   {
@@ -37,7 +38,7 @@ export const doctors: Doctor[] = [
     location: 'PSG Hospitals, Peelamedu',
     availability: 'Tue, Thu, Sat',
     rating: 4.8,
-    imageUrl: 'https://picsum.photos/seed/doc2/400/400',
+    imageUrl: 'https://picsum.photos/seed/dr_nirmala/400/400',
     experience: '15 years'
   },
   {
@@ -47,7 +48,7 @@ export const doctors: Doctor[] = [
     location: 'KMCH, Avinashi Road',
     availability: 'Mon-Sat',
     rating: 4.9,
-    imageUrl: 'https://picsum.photos/seed/doc3/400/400',
+    imageUrl: 'https://picsum.photos/seed/dr_madan/400/400',
     experience: '18 years'
   },
   {
@@ -57,7 +58,7 @@ export const doctors: Doctor[] = [
     location: 'GKNM Hospital, Coimbatore',
     availability: 'Wed, Fri',
     rating: 4.7,
-    imageUrl: 'https://picsum.photos/seed/doc4/400/400',
+    imageUrl: 'https://picsum.photos/seed/dr_senthil/400/400',
     experience: '12 years'
   }
 ];
@@ -69,15 +70,17 @@ export const hospitals: Hospital[] = [
     location: 'Avinashi Road, Peelamedu, Coimbatore',
     type: 'Multi-specialty',
     rating: 4.7,
-    imageUrl: 'https://picsum.photos/seed/psg/800/600'
+    imageUrl: 'https://picsum.photos/seed/psg_hospital/1200/800',
+    description: 'A leading 1800-bed teaching hospital providing affordable multi-specialty care since 1989.'
   },
   {
     id: 'h2',
     name: 'Kovai Medical Center and Hospital (KMCH)',
     location: 'Avinashi Road, Coimbatore',
-    type: 'Private',
+    type: 'Private Tertiary Care',
     rating: 4.8,
-    imageUrl: 'https://picsum.photos/seed/kmch/800/600'
+    imageUrl: 'https://picsum.photos/seed/kmch_hospital/1200/800',
+    description: 'Known for multi-organ transplants and high-end diagnostic technology on the city arterial road.'
   },
   {
     id: 'h3',
@@ -85,14 +88,16 @@ export const hospitals: Hospital[] = [
     location: 'Arts College Road, Coimbatore',
     type: 'Multi-specialty',
     rating: 4.6,
-    imageUrl: 'https://picsum.photos/seed/kgh/800/600'
+    imageUrl: 'https://picsum.photos/seed/kg_hospital/1200/800',
+    description: 'A pioneer in cardiac care and emergency medicine in the heart of Coimbatore.'
   },
   {
     id: 'h4',
     name: 'G. Kuppuswamy Naidu Memorial Hospital (GKNM)',
     location: 'Pappanaickenpalayam, Coimbatore',
-    type: 'Private',
+    type: 'Private Non-profit',
     rating: 4.7,
-    imageUrl: 'https://picsum.photos/seed/gknm/800/600'
+    imageUrl: 'https://picsum.photos/seed/gknm_hospital/1200/800',
+    description: 'Specializes in world-class cardiology, pediatrics, and oncology with a patient-first mission.'
   }
 ];
