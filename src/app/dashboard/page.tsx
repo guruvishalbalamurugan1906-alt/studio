@@ -1,11 +1,10 @@
-
 "use client";
 
 import { Navbar } from "@/components/layout/Navbar";
 import { QuickActions } from "@/components/dashboard/QuickActions";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Calendar, Clock, Video, FileText, ChevronRight } from "lucide-react";
+import { Calendar, Clock, Video, FileText, ChevronRight, HeartPulse } from "lucide-react";
 import Link from "next/link";
 
 export default function DashboardPage() {
