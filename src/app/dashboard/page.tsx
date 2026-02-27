@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Navbar } from "@/components/layout/Navbar";
@@ -13,7 +14,7 @@ export default function DashboardPage() {
   const upcomingAppointments = [
     {
       id: "app1",
-      doctor: "Dr. Sarah Mitchell",
+      doctor: "Dr. Madan Mohan",
       specialty: "Cardiology",
       time: "Today, 2:30 PM",
       type: "Video",
@@ -21,8 +22,8 @@ export default function DashboardPage() {
     },
     {
       id: "app2",
-      doctor: "Dr. James Wilson",
-      specialty: "Dermatology",
+      doctor: "Dr. Arul Selvan",
+      specialty: "Neurology",
       time: "Fri, Oct 25 - 10:00 AM",
       type: "In-Person",
       status: "Confirmed"
@@ -35,7 +36,7 @@ export default function DashboardPage() {
       <main className="container mx-auto px-4 py-8">
         <header className="mb-8">
           <h1 className="font-headline text-3xl font-bold mb-2">Welcome back, {userName}!</h1>
-          <p className="text-muted-foreground">You have 2 appointments scheduled for this week.</p>
+          <p className="text-muted-foreground">You have 2 appointments scheduled for this week in Coimbatore.</p>
         </header>
 
         <QuickActions />
@@ -124,7 +125,7 @@ export default function DashboardPage() {
               <CardContent className="p-8 relative z-10">
                 <h3 className="font-headline text-2xl font-bold mb-4">Complete Your Profile</h3>
                 <p className="text-primary-foreground/80 mb-6">
-                  Providing your medical history helps doctors give better care.
+                  Providing your medical history helps doctors in Coimbatore give better care.
                 </p>
                 <div className="w-full bg-white/20 h-2 rounded-full mb-2">
                   <div className="bg-white w-2/3 h-full rounded-full" />
