@@ -120,7 +120,7 @@ export default function DashboardPage() {
           <div className="space-y-8">
             <Card className="border-none shadow-sm bg-primary text-primary-foreground overflow-hidden relative">
               <div className="absolute top-0 right-0 p-8 opacity-10">
-                <Shield className="h-32 w-32" />
+                <ShieldIcon className="h-32 w-32" />
               </div>
               <CardContent className="p-8 relative z-10">
                 <h3 className="font-headline text-2xl font-bold mb-4">Complete Your Profile</h3>
@@ -159,7 +159,7 @@ export default function DashboardPage() {
   );
 }
 
-function Shield(props: any) {
+function ShieldIcon(props: any) {
   return (
     <svg
       {...props}
